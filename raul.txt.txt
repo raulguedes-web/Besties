@@ -1,0 +1,3 @@
+nome: Raul Gabriel Guedes Da Silva
+Área de Interesse: informatica ou alguma área da marinha/policia
+linguagem preferida:python e Html 
